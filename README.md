@@ -32,8 +32,6 @@ This is **Task 2** of 4 tasks from the CodeAlpha Java Programming Internship. Th
 
 ## Installation
 ```bash
-# Navigate to project directory
-cd D:\System Apps\Hermes\codealpha\stock_trading_platform
 
 # Compile Java files
 javac -d out src/com.github.codealpha/Stock.java src/com.github.codealpha/StockTradingPlatform.java
