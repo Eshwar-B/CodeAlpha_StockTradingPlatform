@@ -1,0 +1,36 @@
+# See http://help.github.com/ignoring-files for more about ignoring files.
+#
+# NOTE: The / at the beginning or middle of a pattern will only match at the
+#       beginning of the path.
+#
+# Ignore all .class files
+*.class
+
+# Ignore all log files
+logs/
+
+# Ignore Java specific files
+*.jsm
+*.jws
+
+# Ignore NetBeans project files
+.apt_generated/
+.classpath
+.project
+*.iml
+
+# Ignore Eclipse project files
+.gradle/
+.settings/
+
+# Ignore IntelliJ IDEA files
+*.iws
+
+# Ignore out directory (compiled classes)
+out/
+
+# Ignore VS Code settings
+.vscode/
+
+# Ignore Windows thumbnails
+Thumbs.db
